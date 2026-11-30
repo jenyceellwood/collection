@@ -3,7 +3,7 @@
 
 title: Flower Library
 tagline: A guide to flowers and their unique characteristics
-by: Jenyce Ellwood
+by: Jenyce & Alejandra Viera 
 about: Explore different flowers, their colors, seasons, vase life, and uses in floral arrangements.
 theme: gallery
 items: flowers
