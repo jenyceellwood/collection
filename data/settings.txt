@@ -1,20 +1,23 @@
-title: The Flower Library
-tagline: Discover the beauty behind every bloom.
-by: Jenyce Ellwood and Alejandra Viera
-about: Explore our collection of flowers and discover their colors, seasons, vase life, and uses in floral arrangements.
-theme: retro
+
+# SETTINGS: Flower Library
+
+title: Flower Library
+tagline: A guide to flowers and their unique characteristics
+by: Jenyce Ellwood
+about: Explore different flowers, their colors, seasons, vase life, and uses in floral arrangements.
+theme: gallery
 items: flowers
 
-# Gallery cards
+# The cards in the gallery
 card title: name
 card subtitle: type
 card image: image
-card shape: square
+card shape: tall
 
 # Search, filters and sorting
 search: name, type, colors, season, uses
-filters: type, colors, season, uses
+filters: type, season, colors
 sort: name, vase_life
 
-# Flower details
+# The fields on each flower's page
 details: type, colors, season, vase_life, uses, description, credit
