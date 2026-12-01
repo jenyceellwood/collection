@@ -3,7 +3,7 @@
 
 title: Flower Library
 tagline: A guide to flowers and their unique characteristics
-by: Jenyce & Alejandra Viera 
+by: Jenyce Ellwood & Alejandra Viera 
 about: Explore different flowers, their colors, seasons, vase life, and uses in floral arrangements. Our collection contains 16 flowers, with focal flowers being the most common type at 8 out of 16. Carnation has the longest vase life at 14 days, and 12 of our 16 flowers have an average rating above 4 stars.
 theme: gallery
 items: flowers
